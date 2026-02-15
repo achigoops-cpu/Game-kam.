@@ -1,0 +1,20 @@
+// Database Jawaban Jingle (Update path ke file MP3 lokal)
+const jingleLibrary = [
+    { brand: "Astro", audio: "assets/audio/astro.mp3" },
+    { brand: "Shopee", audio: "assets/audio/shopee.mp3" },
+    { brand: "Tokopedia", audio: "assets/audio/tokopedia.mp3" }
+];
+
+// Logika Validasi Game (3 Soal Benar = Menang)
+function checkUserAnswer(input, correct) {
+    if (input === correct) {
+        score++;
+        if (score === 3) {
+            showWinnerScreen(); // Hadiah muncul
+        } else {
+            nextQuestion(); // Lanjut
+        }
+    } else {
+        endGame(); // Berhenti jika salah
+    }
+}
